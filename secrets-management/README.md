@@ -316,14 +316,18 @@ DL-LABS / SECURITY / VAULT /
 
 ```
 
----
-
-
 ## 👤 Author
 
-**Dosseh Lassey**
-Founder, DL-LABS - Where Infrastructure Meets Intelligence ·
-Infrastructure · Engineering · Automation · AI
+**Dosseh Lassey**  
+Founder, DL Labs  
+Infrastructure · Engineering · Automation · Security · AI
 
 ---
 
+<div align="center">
+
+**DL Labs — Building Modern Enterprise Platforms**
+
+*From Infrastructure to Intelligent Platforms*
+
+</div>
