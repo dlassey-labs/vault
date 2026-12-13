@@ -114,14 +114,15 @@ vault/
 ## 👤 Author
 
 **Dosseh Lassey**  
-Founder, DL-LABS — Infrastructure · Engineering · Automation · Security · AI
+Founder, DL Labs  
+Infrastructure · Engineering · Automation · Security · AI
 
 ---
 
-
 <div align="center">
 
-**DL-LABS — Building Modern Enterprise Platforms**  
-*From Infrastructure to Intelligent Systems*
+**DL Labs — Building Modern Enterprise Platforms**
+
+*From Infrastructure to Intelligent Platforms*
 
 </div>
